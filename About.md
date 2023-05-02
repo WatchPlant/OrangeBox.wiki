@@ -1,5 +1,3 @@
-# About Orange Box
-
 ## Components
 
 ## Requirements
