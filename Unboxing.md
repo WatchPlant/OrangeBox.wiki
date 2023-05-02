@@ -1,4 +1,4 @@
-### When you receive the Orange Box, please complete the following steps before turning it on for the first time.
+**When you receive the Orange Box, please complete the following steps before turning it on for the first time.**
 
 Add image
 
