@@ -7,6 +7,6 @@ Orange Box is waterproof, battery-powered, and wireless. It is built around the 
 ## Table of contents
 1. [About](1.-About)
 1. [Unboxing](2.-Unboxing)
-1. [First setup](3.-Firs-setup)
+1. [First setup](3.-First-setup)
 1. [Normal operation](4.-Normal-operation)
 1. [Advanced](5.-Advanced)
